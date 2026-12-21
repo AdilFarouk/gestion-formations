@@ -3,7 +3,6 @@
 Application Web Full Stack permettant de gérer un catalogue de formations (consultation, création, modification et suppression), construite avec une architecture séparée **Laravel (API REST)** et **React + TypeScript (Frontend)**.
 
 * **Étudiant :** Adil Farouk
-* **Enseignant :** Pr. Nefdaoui Aymane
 * **Année universitaire :** 2026/2027
 
 ---
